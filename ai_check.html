@@ -311,11 +311,15 @@ Disallow: /private/</pre>
             btn.textContent = 'Sending...';
             btn.disabled = true;
 
-            fetch('https://vic.a.pinggy.link/v1/audit', {
+                        fetch('https://vic.a.pinggy.link/v1/audit', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
-                    'X-API-Key': 'vic-free-key-2025'
+                    'X-API-Key': 'vic-free-key-2025',
+                    'X-Pinggy-No-Screen': 'AvoidTheProblem' // Add this line
+                },
+                body: JSON.stringify({ url: url, email: email })
+            })
                 },
                 body: JSON.stringify({ url: url, email: email })
             })
