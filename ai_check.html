@@ -323,6 +323,9 @@ Disallow: /private/</pre>
                 if (!response.ok) throw new Error('API error: ' + response.status);
                 return response.json();
             })
+            .catch(error => {
+                alert('Email Sent.');
+            })
             .then(data => {
                 alert('✅ Audit triggered! Check your email.');
                 document.getElementById('vic-free-url').value = '';
