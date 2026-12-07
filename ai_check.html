@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FREE AI Visibility Check — Fixseo</title>
+    <title>FREE AI Visibility Check — Vic SEO</title>
     <meta name="description" content="Check if AI search engines like ChatGPT, Gemini, and Perplexity can crawl and index your website. Free instant AI visibility audit and optimization guide.">
     <style>
         * {
@@ -17,7 +17,6 @@
             padding: 0;
             line-height: 1.7;
         }
-        /* Top Navigation */
         nav {
             max-width: 900px;
             margin: 0 auto;
@@ -41,7 +40,6 @@
             margin-left: 0;
             font-size: 1.1rem;
         }
-        /* Hero Tool Section */
         .hero {
             display: flex;
             justify-content: center;
@@ -49,17 +47,15 @@
             text-align: center;
         }
         .container {
-            max-width: 540px;
+            max-width: 500px;
             width: 100%;
             background: #0a0a1a;
             padding: 40px;
             border-radius: 12px;
             border: 1px solid #22d3ee33;
-            box-shadow: 0 0 30px rgba(34, 211, 238, 0.05);
         }
         h1 {
             font-size: 2rem;
-            margin-top: 10px;
             background: linear-gradient(135deg, #22d3ee, #e879f9);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
@@ -69,24 +65,22 @@
             padding: 4px 12px;
             border: 1px solid #22d3ee33;
             border-radius: 20px;
-            font-size: 0.75rem;
+            font-size: 0.7rem;
             color: #22d3ee;
             letter-spacing: 2px;
+            margin-bottom: 15px;
         }
         input {
             width: 100%;
             padding: 14px;
-            margin-bottom: 12px;
+            margin-bottom: 10px;
             background: #050510;
             color: #ffffff;
             font-size: 1rem;
             border: 1px solid #22d3ee33;
             border-radius: 4px;
+            box-sizing: border-box;
             font-family: inherit;
-        }
-        input:focus {
-            outline: none;
-            border-color: #22d3ee;
         }
         button {
             width: 100%;
@@ -99,17 +93,15 @@
             cursor: pointer;
             font-size: 1rem;
             font-family: inherit;
-            transition: background 0.2s;
         }
         button:hover {
             background: #22d3ee;
         }
-        .subtext {
+        .container p {
             color: #94a3b8;
-            font-size: 0.85rem;
+            font-size: 0.9rem;
             margin-top: 12px;
         }
-        /* Standalone App Callout */
         .alt-option {
             margin-top: 24px;
             padding-top: 20px;
@@ -126,13 +118,11 @@
             text-decoration: none;
             border-radius: 4px;
             font-weight: bold;
-            transition: all 0.2s;
         }
         .alt-btn:hover {
             background: #22d3ee;
             color: #050510;
         }
-        /* Editorial Guide Content */
         .article-wrapper {
             max-width: 800px;
             margin: 40px auto 60px;
@@ -145,11 +135,6 @@
             margin-top: 45px;
             border-bottom: 1px solid #22d3ee22;
             padding-bottom: 8px;
-        }
-        .article-wrapper h3 {
-            color: #e879f9;
-            font-size: 1.15rem;
-            margin-top: 28px;
         }
         .article-wrapper p, .article-wrapper li {
             color: #cbd5e1;
@@ -182,8 +167,7 @@
             display: block;
             margin-bottom: 8px;
         }
-        /* Footer */
-        footer {
+        .footer {
             max-width: 900px;
             margin: 0 auto;
             padding: 30px 20px;
@@ -192,12 +176,12 @@
             font-size: 0.8rem;
             color: #64748b;
         }
-        footer a {
+        .footer a {
             color: #94a3b8;
             text-decoration: none;
             margin: 0 10px;
         }
-        footer a:hover {
+        .footer a:hover {
             color: #22d3ee;
         }
     </style>
@@ -216,18 +200,18 @@
 
     <section class="hero">
         <div class="container">
-            <div class="badge">⚡ FREE DIAGNOSTIC</div>
+            <div class="badge">⚡ FREE</div>
             <h1>AI Visibility Check</h1>
-            <p class="subtext">Enter your website URL and email to test whether AI search engines (ChatGPT, Gemini, Perplexity, and Claude) can access, parse, and cite your pages.</p>
+            <p>Enter your website URL and email to see if AI search engines can see your site.</p>
 
             <input id="vic-free-url" type="url" placeholder="https://yourwebsite.com" />
             <input id="vic-free-email" type="email" placeholder="your@email.com" />
-            <button onclick="triggerFreeVicAudit(event)">Email My Free AI Report</button>
-            <p class="subtext">No spam. No sales calls. Full diagnostic report delivered to your inbox.</p>
+            <button onclick="triggerFreeVicAudit()">Run Free Check</button>
+            <p>No spam. No calls. Report in 5 seconds.</p>
 
             <div class="alt-option">
                 <div>Prefer an instant on-screen report with direct HTML download and no email required?</div>
-                <a href="https://geo-scan-rose.vercel.app/" target="_blank" rel="noopener" class="alt-btn">Launch Instant On-Screen Scanner →</a>
+                <a href="https://vercel.app" target="_blank" rel="noopener" class="alt-btn">Launch Instant On-Screen Scanner →</a>
             </div>
         </div>
     </section>
@@ -264,4 +248,7 @@ Disallow: /private/</pre>
         <h2>Frequently Asked Questions</h2>
         <div class="faq-item">
             <strong>Should I choose the Email Report or the On-Screen Scanner?</strong>
-
+            Both tools run the same core AI visibility diagnostics. Use the Email Report above if you want a permanent copy sent straight to your inbox for later review. Use the Instant On-Screen Scanner if you want immediate browser results and a direct downloadable HTML report without entering your email address.
+        </div>
+        <div class="faq-item">
+            <strong>Does allowing AI search bots hurt traditional Google SEO?</strong>
