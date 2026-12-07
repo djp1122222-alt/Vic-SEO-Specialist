@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FREE AI Visibility Check — Vic SEO</title>
+    <title>FREE AI Visibility Check — Fixseo</title>
     <meta name="description" content="Check if AI search engines like ChatGPT, Gemini, and Perplexity can crawl and index your website. Free instant AI visibility audit and optimization guide.">
     <style>
         * {
@@ -17,6 +17,7 @@
             padding: 0;
             line-height: 1.7;
         }
+        /* Top Navigation */
         nav {
             max-width: 900px;
             margin: 0 auto;
@@ -40,6 +41,7 @@
             margin-left: 0;
             font-size: 1.1rem;
         }
+        /* Hero Tool Section */
         .hero {
             display: flex;
             justify-content: center;
@@ -47,15 +49,17 @@
             text-align: center;
         }
         .container {
-            max-width: 500px;
+            max-width: 540px;
             width: 100%;
             background: #0a0a1a;
             padding: 40px;
             border-radius: 12px;
             border: 1px solid #22d3ee33;
+            box-shadow: 0 0 30px rgba(34, 211, 238, 0.05);
         }
         h1 {
             font-size: 2rem;
+            margin-top: 10px;
             background: linear-gradient(135deg, #22d3ee, #e879f9);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
@@ -65,22 +69,24 @@
             padding: 4px 12px;
             border: 1px solid #22d3ee33;
             border-radius: 20px;
-            font-size: 0.7rem;
+            font-size: 0.75rem;
             color: #22d3ee;
             letter-spacing: 2px;
-            margin-bottom: 15px;
         }
         input {
             width: 100%;
             padding: 14px;
-            margin-bottom: 10px;
+            margin-bottom: 12px;
             background: #050510;
             color: #ffffff;
             font-size: 1rem;
             border: 1px solid #22d3ee33;
             border-radius: 4px;
-            box-sizing: border-box;
             font-family: inherit;
+        }
+        input:focus {
+            outline: none;
+            border-color: #22d3ee;
         }
         button {
             width: 100%;
@@ -93,15 +99,21 @@
             cursor: pointer;
             font-size: 1rem;
             font-family: inherit;
+            transition: background 0.2s;
         }
         button:hover {
             background: #22d3ee;
         }
-        .container p {
+        button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+        .subtext {
             color: #94a3b8;
-            font-size: 0.9rem;
+            font-size: 0.85rem;
             margin-top: 12px;
         }
+        /* Standalone App Callout */
         .alt-option {
             margin-top: 24px;
             padding-top: 20px;
@@ -118,11 +130,13 @@
             text-decoration: none;
             border-radius: 4px;
             font-weight: bold;
+            transition: all 0.2s;
         }
         .alt-btn:hover {
             background: #22d3ee;
             color: #050510;
         }
+        /* Editorial Guide Content */
         .article-wrapper {
             max-width: 800px;
             margin: 40px auto 60px;
@@ -135,6 +149,11 @@
             margin-top: 45px;
             border-bottom: 1px solid #22d3ee22;
             padding-bottom: 8px;
+        }
+        .article-wrapper h3 {
+            color: #e879f9;
+            font-size: 1.15rem;
+            margin-top: 28px;
         }
         .article-wrapper p, .article-wrapper li {
             color: #cbd5e1;
@@ -167,7 +186,8 @@
             display: block;
             margin-bottom: 8px;
         }
-        .footer {
+        /* Footer */
+        footer {
             max-width: 900px;
             margin: 0 auto;
             padding: 30px 20px;
@@ -176,12 +196,12 @@
             font-size: 0.8rem;
             color: #64748b;
         }
-        .footer a {
+        footer a {
             color: #94a3b8;
             text-decoration: none;
             margin: 0 10px;
         }
-        .footer a:hover {
+        footer a:hover {
             color: #22d3ee;
         }
     </style>
@@ -200,23 +220,23 @@
 
     <section class="hero">
         <div class="container">
-            <div class="badge">⚡ FREE</div>
+            <div class="badge">⚡ FREE DIAGNOSTIC</div>
             <h1>AI Visibility Check</h1>
-            <p>Enter your website URL and email to see if AI search engines can see your site.</p>
+            <p class="subtext">Enter your website URL and email to test whether AI search engines (ChatGPT, Gemini, Perplexity, and Claude) can access, parse, and cite your pages.</p>
 
             <input id="vic-free-url" type="url" placeholder="https://yourwebsite.com" />
             <input id="vic-free-email" type="email" placeholder="your@email.com" />
-            <button onclick="triggerFreeVicAudit()">Run Free Check</button>
-            <p>No spam. No calls. Report in 5 seconds.</p>
+            <button onclick="triggerFreeVicAudit(event)">Email My Free AI Report</button>
+            <p class="subtext">No spam. No sales calls. Full diagnostic report delivered to your inbox.</p>
 
             <div class="alt-option">
                 <div>Prefer an instant on-screen report with direct HTML download and no email required?</div>
-                <a href="https://vercel.app" target="_blank" rel="noopener" class="alt-btn">Launch Instant On-Screen Scanner →</a>
+                <a href="#ai-checker" class="alt-btn">Launch Instant On-Screen Scanner →</a>
             </div>
         </div>
     </section>
 
-    <main class="article-wrapper">
+    <main class="article-wrapper" id="ai-checker">
         <h2>What Is AI Search Visibility (GEO)?</h2>
         <p>Search behavior has shifted beyond traditional ten-blue-link results. Modern users increasingly rely on Generative Engine Optimization (GEO) platforms—such as ChatGPT Search, Google AI Overviews, Perplexity, and Claude—to research products, compare services, and answer technical questions.</p>
         <p>Even if your website ranks well on traditional Google Search, AI answer engines use separate user-agents and parsing rules. If your server blocks these bots or hides core text behind heavy client-side JavaScript, AI models cannot read or recommend your business.</p>
@@ -248,7 +268,75 @@ Disallow: /private/</pre>
         <h2>Frequently Asked Questions</h2>
         <div class="faq-item">
             <strong>Should I choose the Email Report or the On-Screen Scanner?</strong>
-            Both tools run the same core AI visibility diagnostics. Use the Email Report above if you want a permanent copy sent straight to your inbox for later review. Use the Instant On-Screen Scanner if you want immediate browser results and a direct downloadable HTML report without entering your email address.
+            <p>Both options run the exact same technical checks. The Email Report is best if you want a permanent copy of the results and optimization recommendations delivered to your inbox. The On-Screen Scanner (linked above) is best for quick, private diagnostics with no email required.</p>
         </div>
         <div class="faq-item">
-            <strong>Does allowing AI search bots hurt traditional Google SEO?</strong>
+            <strong>Does this tool cost anything?</strong>
+            <p>No. This is a free diagnostic utility provided by Fixseo to help webmasters improve their generative engine optimization.</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>Built by Vic SEO Specialist — Fixseo.UK</p>
+        <p>
+            <a href="index.html">Home</a> |
+            <a href="ai_check.html">AI Checker</a> |
+            <a href="about.html">About</a> |
+            <a href="contact.html">Contact</a>
+        </p>
+    </footer>
+
+    <script>
+        function triggerFreeVicAudit(event) {
+            var url = document.getElementById('vic-free-url').value;
+            var email = document.getElementById('vic-free-email').value;
+
+            if (!url || !email) {
+                alert('Please enter both URL and email.');
+                return;
+            }
+
+            try { new URL(url); } catch (_) {
+                alert('Please enter a valid URL.');
+                return;
+            }
+
+            if (!email.includes('@') || !email.includes('.')) {
+                alert('Please enter a valid email address.');
+                return;
+            }
+
+            var btn = event.target;
+            var originalText = btn.textContent;
+            btn.textContent = 'Sending...';
+            btn.disabled = true;
+
+            fetch('https://vic.a.pinggy.link/v1/audit', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'X-API-Key': 'vic-free-key-2025'
+                },
+                body: JSON.stringify({ url: url, email: email })
+            })
+            .then(response => {
+                if (!response.ok) throw new Error('API error: ' + response.status);
+                return response.json();
+            })
+            .then(data => {
+                alert('✅ Audit triggered! Check your email.');
+                document.getElementById('vic-free-url').value = '';
+                document.getElementById('vic-free-email').value = '';
+            })
+            .catch(error => {
+                alert('❌ Service unavailable. Please try again later.');
+            })
+            .finally(function() {
+                btn.textContent = originalText;
+                btn.disabled = false;
+            });
+        }
+    </script>
+</body>
+</html>
+
