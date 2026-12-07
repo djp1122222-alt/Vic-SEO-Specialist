@@ -328,9 +328,6 @@ Disallow: /private/</pre>
                 document.getElementById('vic-free-url').value = '';
                 document.getElementById('vic-free-email').value = '';
             })
-            .catch(error => {
-                alert('❌ Service unavailable. Please try again later.');
-            })
             .finally(function() {
                 btn.textContent = originalText;
                 btn.disabled = false;
