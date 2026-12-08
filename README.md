@@ -10,7 +10,7 @@
 
 [![Website](https://img.shields.io/badge/Website-fixseo.uk-blue?style=flat-square)](https://fixseo.uk)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
-[![Better Stack Badge](https://incidents.betterstack.com/status-badges/v1/monitor/376wa.svg)](https://incidents.betterstack.com/?utm_source=status_badge)
+[![Better Stack Badge](https://incidents.betterstack.com/status-badges/v2/monitor/376wa.svg)](https://incidents.betterstack.com/?utm_source=status_badge)
 
 ---
 
