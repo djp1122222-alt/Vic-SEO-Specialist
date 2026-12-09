@@ -7,34 +7,42 @@
 # search=yes (Index me in search)
 # ai-input=yes (Use me for RAG/answers)
 # ai-train=no (Do NOT train your models on my work)
-Content-Signal: search=yes, ai-input=yes, ai-train=no
+# Content-Signal: search=yes, ai-input=yes, ai-train=no
 
 # ── SEARCH ENGINES (ALLOW) ──
 User-agent: Googlebot
 Allow: /
+Disallow: /status.html
 
 User-agent: Bingbot
 Allow: /
+Disallow: /status.html
 
 User-agent: DuckDuckBot
 Allow: /
+Disallow: /status.html
 
 User-agent: Applebot
 Allow: /
+Disallow: /status.html
 
 # ── AI SEARCH & CITATION BOTS (ALLOW) ──
 # These bots fetch pages to answer user queries in real-time
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /status.html
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /status.html
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /status.html
 
 User-agent: Claude-Web
 Allow: /
+Disallow: /status.html
 
 # ── AI TRAINING BOTS (BLOCK) ──
 # These bots scrape data to train foundation models
@@ -62,9 +70,9 @@ Disallow: /
 # ── EVERYONE ELSE ──
 User-agent: *
 Allow: /
+Disallow: /status.html
 
 Sitemap: https://fixseo.uk/sitemap.xml
-
 
 
 
