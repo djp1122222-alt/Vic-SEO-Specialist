@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=45&duration=3000&pause=500&color=22d3ee&center=true&vCenter=true&width=600&height=100&lines=Fixseo;Automated+SEO+Audits;AI+Visibility+Scans;Delivered+in+5+Seconds" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=45&duration=3000&pause=500&color=22d3ee&center=true&vCenter=true&width=600&height=100&lines=Fixseo;Automated+SEO+Audits;AI+Visibility+Scans;Delivered+Instantly" alt="Typing SVG" />
 </p>
 
 # Fixseo — SEO Audit & Digital Growth Agency
 
 ![Fixseo Logo](https://fixseo.uk/IMG_7106.jpeg)
 
-**Automated SEO audits in 5 seconds. Get a score, issues list, and fix guide delivered to your inbox.**
+**Automated Instant SEO audit’s. Get a score, issues list, and fix guide delivered to your inbox.**
 
 [![Website](https://img.shields.io/badge/Website-fixseo.uk-blue?style=flat-square)](https://fixseo.uk)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
@@ -23,7 +23,7 @@ Visit Fixseo → **[https://fixseo.uk](https://fixseo.uk)**
 ## ✨ Features
 
 ### 🔍 Automated SEO Audits
-- Get a full SEO score in 5 seconds
+- Get a full SEO score instantly
 - Identify technical issues holding your site back
 - Receive a step-by-step fix guide
 - No calls. No meetings. No subscriptions.
@@ -56,7 +56,7 @@ Visit Fixseo → **[https://fixseo.uk](https://fixseo.uk)**
 | :--- | :--- | :--- |
 | **AI Visibility Check** | Free | Check if AI can see your site |
 | **Quick Fix Guide** | £9.99 | Step-by-step fix guide only |
-| **Full SEO Audit + Guide** | £19.99 | Complete audit + fix guide |
+| **Full SEO Audit + Guide** | £9.99 | Complete audit + fix guide |
 
 ---
 
@@ -69,7 +69,7 @@ Visit Fixseo → **[https://fixseo.uk](https://fixseo.uk)**
 | **3** | You receive a score and issues list |
 | **4** | Apply the fixes and improve your ranking |
 
- AI-ready format: Paste the report + your index.html into ChatGPT or Claude to fix every error in seconds
+AI-ready format: Paste the report + your index.html into ChatGPT or Claude to fix every error in seconds
 
 ---
 
