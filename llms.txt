@@ -1,33 +1,35 @@
-# Fixseo — SEO Audit & Digital Growth Agency
+# FixSEO — Instant Website SEO Audit & AI Visibility Specialist
+
+> FixSEO (powered by Vic SEO Specialist) provides instant automated website SEO audits and free AI visibility checks. Reports are delivered straight to your inbox in an AI-ready format—paste the report and your `index.html` into ChatGPT or Claude to fix every error in seconds.
 
 ## About
-Fixseo is an automated SEO audit service that delivers a complete website audit report in 5 seconds.
+FixSEO is an automated SEO audit and AI visibility service built in the UK by Vic. No calls, no meetings, and no subscriptions—just instant, actionable technical and on-page SEO reports.
 
 ## Services
-- Free AI Visibility Check (free)
-- Full SEO Audit + Quick Fix Guide (£19.99)
-- Quick Fix Guide (£9.99)
-- VicMailer — Email Outreach System (£9/month+)
+- [Free AI Visibility Scanner](https://geo-scan-rose.vercel.app): Check Title, H1, `robots.txt`, `llms.txt`, and `sitemap.xml` for ChatGPT, Gemini, and Perplexity readiness (Free)
+- [Full SEO Audit Report + Quick Fix Guide](https://gumroad.com): Instant website SEO score, prioritised issues list, step-by-step fix guide, and AI-ready format (£9.99 one-time)
 
 ## Products
-- vSecure: https://v-secure-beige.vercel.app
-- VicMailer: https://vic-mailer-app-v2.vercel.app
-- GEO Scan: https://geo-scan-rose.vercel.app
+- [vSecure](https://v-secure-beige.vercel.app): Passive web security scanner
+- [VicMailer](https://vic-mailer-app-v2.vercel.app): Email outreach, scraper, and AI agent suite (£9/month+)
+- [GEO Scan](https://geo-scan-rose.vercel.app): Instant website AI visibility scanner
 
 ## Contact
 - Website: https://fixseo.uk
 - Email: vic@fixseo.uk
 
 ## Team
-- Vic — Founder
+- Vic — Founder & Developer
 
 ## FAQ
-- How long does an audit take? 5 seconds.
-- What's included in the audit? SEO score, issues list, fix guide.
-- Can I sell these tools? Yes, white-label options available.
+- **How long does an audit take?** Instant delivery straight to your inbox.
+- **What's included in the audit?** Overall SEO score, technical & on-page issues list, step-by-step fix guide, AI visibility check, and AI-ready format for ChatGPT/Claude.
+- **Do I need technical skills?** No. Upload the FixSEO error report and your `index.html` into ChatGPT or Claude to apply fixes automatically.
+- **What is the refund policy?** Full refund if the report fails to deliver.
 
 ## Navigation
-- Home: https://fixseo.uk
-- Privacy: https://fixseo.uk/privacy
-- Terms: https://fixseo.uk/terms
-- Contact: https://fixseo.uk/contact
+- [Home](https://fixseo.uk/)
+- [About](https://fixseo.uk)
+- [Privacy](https://fixseo.uk)
+- [Terms](https://fixseo.uk)
+- [Contact](https://fixseo.uk)
