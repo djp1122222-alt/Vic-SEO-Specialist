@@ -1,6 +1,6 @@
 # FixSEO — Instant Website SEO Audit & AI Visibility Specialist
 
-> FixSEO (powered by Vic SEO Specialist) provides instant automated website SEO audits and free AI visibility checks. Reports are delivered straight to your inbox in an AI-ready format—paste the report and your `index.html` into ChatGPT or Claude to fix every error in seconds.
+> FixSEO FOR SMALL BUSINESS OWNERS & SOLO DEVS provides instant automated website SEO audits and free AI visibility checks. Reports are delivered straight to your inbox in an AI-ready format—paste the report and your `index.html` into ChatGPT or Claude to fix every error in seconds.
 
 ## About
 FixSEO is an automated SEO audit and AI visibility service built in the UK by Vic. No calls, no meetings, and no subscriptions—just instant, actionable technical and on-page SEO reports.
@@ -8,6 +8,8 @@ FixSEO is an automated SEO audit and AI visibility service built in the UK by Vi
 ## Services
 - [Free AI Visibility Scanner](https://geo-scan-rose.vercel.app): Check Title, H1, `robots.txt`, `llms.txt`, and `sitemap.xml` for ChatGPT, Gemini, and Perplexity readiness (Free)
 - [Full SEO Audit Report + Quick Fix Guide](https://gumroad.com/l/vicseoaudit): Instant website SEO score, prioritised issues list, step-by-step fix guide, and AI-ready format (£9.99 one-time)
+- [Compare](https://fixseo.uk/fixseo-vs-ahrefs.html): one-off vs monthly suites
+- [Contact](mailto:vic@fixseo.uk/contact.html): founder inbox
 
 ## Products
 - [vSecure](https://v-secure-beige.vercel.app): Passive web security scanner
@@ -29,7 +31,10 @@ FixSEO is an automated SEO audit and AI visibility service built in the UK by Vi
 
 ## Navigation
 - [Home](https://fixseo.uk/)
-- [About](https://fixseo.uk)
-- [Privacy](https://fixseo.uk)
-- [Terms](https://fixseo.uk)
-- [Contact](https://fixseo.uk)
+- [About](https://fixseo.uk/about.html)
+- [Privacy](https://fixseo.uk/privacy.html)
+- [Terms](https://fixseo.uk/terms.html)
+- [Contact](https://fixseo.uk/contact.html)
+- [Status](https://fixseo.uk/status.html)
+- [Compare](https://fixseo.uk/fixseo-vs-ahrefs.html)
+
