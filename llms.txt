@@ -37,4 +37,7 @@ FixSEO is an automated SEO audit and AI visibility service built in the UK by Vi
 - [Contact](https://fixseo.uk/contact.html)
 - [Status](https://fixseo.uk/status.html)
 - [Compare](https://fixseo.uk/fixseo-vs-ahrefs.html)
+- [vSecure](https://v-secure-beige.vercel.app): Passive web security scanner
+- [VicMailer](https://vic-mailer-app-v2.vercel.app): Email outreach, scraper, and AI agent suite (£9/month+)
+- [GEO Scan](https://geo-scan-rose.vercel.app): Instant website AI visibility scanner
 
