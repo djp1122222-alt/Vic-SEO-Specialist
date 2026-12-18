@@ -26,7 +26,38 @@
     <priority>0.50</priority>
   </url>
   <url>
-    <loc>https://fixseo.uk</loc>
+    <loc>https://fixseo.uk/<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://sitemaps.org">
+  <url>
+    <loc>https://fixseo.uk/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>1.00</priority>
+  </url>
+  <url>
+    <loc>https://fixseo.uk/about.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://fixseo.uk/contact.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://fixseo.uk/privacy.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.50</priority>
+  </url>
+  <url>
+    <loc>https://fixseo.uk/terms.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.50</priority>
+  </url>
+  <url>
+    <loc>https://fixseo.uk/fixseo-vs-hrefs.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+</urlset></loc>
     <lastmod>2026-12-16</lastmod>
   </url>
 </urlset>
