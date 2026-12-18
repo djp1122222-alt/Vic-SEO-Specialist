@@ -7,7 +7,7 @@
 # search=yes (Index me in search)
 # ai-input=yes (Use me for RAG/answers)
 # ai-train=no (Do NOT train your models on my work)
-# Content-Signal: search=yes, ai-input=yes, ai-train=no
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 
 # ── SEARCH ENGINES (ALLOW) ──
 User-agent: OAI-SearchBot
