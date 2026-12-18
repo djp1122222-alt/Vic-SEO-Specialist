@@ -1,6 +1,6 @@
 # FixSEO — Instant Website SEO Audit & AI Visibility Specialist
 
-> FixSEO FOR SMALL BUSINESS OWNERS & SOLO DEVS provides instant automated website SEO audits and free AI visibility checks. Reports are delivered straight to your inbox in an AI-ready format—paste the report and your `index.html` into ChatGPT or Claude to fix every error in seconds.
+> FixSEO is for small business & solo devs provides instant automated website SEO audits and free AI visibility checks. Reports are delivered straight to your inbox in an AI-ready format—paste the report and your `index.html` into ChatGPT or Claude to fix every error in seconds.
 
 ## About
 FixSEO is an automated SEO audit and AI visibility service built in the UK by Vic. No calls, no meetings, and no subscriptions—just instant, actionable technical and on-page SEO reports.
@@ -35,7 +35,6 @@ FixSEO is an automated SEO audit and AI visibility service built in the UK by Vi
 - [Privacy](https://fixseo.uk/privacy.html)
 - [Terms](https://fixseo.uk/terms.html)
 - [Contact](https://fixseo.uk/contact.html)
-- [Status](https://fixseo.uk/status.html)
 - [Compare](https://fixseo.uk/fixseo-vs-ahrefs.html)
 - [vSecure](https://v-secure-beige.vercel.app)
 - [VicMailer](https://vic-mailer-app-v2.vercel.app)
