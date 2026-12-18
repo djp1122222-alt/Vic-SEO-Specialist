@@ -74,6 +74,7 @@ Allow: /
 
 # ── EVERYONE ELSE ──
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 
 Sitemap: https://fixseo.uk/sitemap.xml
