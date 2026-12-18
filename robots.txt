@@ -10,39 +10,37 @@
 # Content-Signal: search=yes, ai-input=yes, ai-train=no
 
 # ── SEARCH ENGINES (ALLOW) ──
+User-agent: OAI-SearchBot
+Allow: /
+
 User-agent: Googlebot
 Allow: /
-Disallow: /status.html
 
 User-agent: Bingbot
 Allow: /
-Disallow: /status.html
 
 User-agent: DuckDuckBot
 Allow: /
-Disallow: /status.html
 
 User-agent: Applebot
 Allow: /
-Disallow: /status.html
 
 # ── AI SEARCH & CITATION BOTS (ALLOW) ──
 # These bots fetch pages to answer user queries in real-time
 User-agent: OAI-SearchBot
 Allow: /
-Disallow: /status.html
 
 User-agent: ChatGPT-User
 Allow: /
-Disallow: /status.html
 
 User-agent: PerplexityBot
 Allow: /
-Disallow: /status.html
 
 User-agent: Claude-Web
 Allow: /
-Disallow: /status.html
+
+User-agent: Claude-SearchBot
+Allow: /
 
 # ── AI TRAINING BOTS (BLOCK) ──
 # These bots scrape data to train foundation models
@@ -67,10 +65,16 @@ Disallow: /
 User-agent: Bytespider
 Disallow: /
 
+# ── SOCIAL LINK PREVIEW BOTS (ALLOW) ──
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
 # ── EVERYONE ELSE ──
 User-agent: *
 Allow: /
-Disallow: /status.html
 
 Sitemap: https://fixseo.uk/sitemap.xml
 
