@@ -9,7 +9,7 @@ FixSEO is an automated SEO audit and AI visibility service built in the UK by Vi
 - [Free AI Visibility Scanner](https://geo-scan-rose.vercel.app): Check Title, H1, `robots.txt`, `llms.txt`, and `sitemap.xml` for ChatGPT, Gemini, and Perplexity readiness (Free)
 - [Full SEO Audit Report + Quick Fix Guide](https://gumroad.com/l/vicseoaudit): Instant website SEO score, prioritised issues list, step-by-step fix guide, and AI-ready format (£9.99 one-time)
 - [Compare](https://fixseo.uk/fixseo-vs-ahrefs.html): one-off vs monthly suites
-- [Contact](mailto:vic@fixseo.uk/contact.html): founder inbox
+- [Contact](mailto:vic@fixseo.uk): founder inbox
 
 ## Products
 - [vSecure](https://v-secure-beige.vercel.app): Passive web security scanner
