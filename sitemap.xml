@@ -2,62 +2,27 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://fixseo.uk/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <priority>1.00</priority>
-  </url>
-  <url>
-    <loc>https://fixseo.uk/about.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://fixseo.uk/contact.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://fixseo.uk/privacy.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <priority>0.50</priority>
-  </url>
-  <url>
-    <loc>https://fixseo.uk/terms.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <priority>0.50</priority>
-  </url>
-  <url>
-    <loc>https://fixseo.uk/<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://fixseo.uk/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <priority>1.00</priority>
-  </url>
-  <url>
-    <loc>https://fixseo.uk/about.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://fixseo.uk/contact.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://fixseo.uk/privacy.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <priority>0.50</priority>
-  </url>
-  <url>
-    <loc>https://fixseo.uk/terms.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <priority>0.50</priority>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://fixseo.uk/fixseo-vs-ahrefs.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
-</urlset></loc>
-    <lastmod>2026-12-16</lastmod>
+  <url>
+    <loc>https://fixseo.uk/about.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://fixseo.uk/contact.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://fixseo.uk/privacy.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://fixseo.uk/terms.html</loc>
+    <lastmod>2026-12-18</lastmod>
   </url>
 </urlset>
+
